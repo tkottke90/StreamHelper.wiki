@@ -67,7 +67,7 @@ The application does require an SQL database to operate.  The Database configura
 | Variable        | Description                | Required  | Default       |
 |---------------|------------------------------|----------|-------------|
 | DATABASE\_URL   | The connection string for the database used by the application.              | Yes      | ''            |
-| DATABASE\_SCHEMA | The schema name for the database used by the application.                    | Yes      | ''            |
+| DATABASE\_SCHEMA | The "flavor" of your database.  This can be: `sqlite`, `postgresql`, or `mysql` and needs to match the database your connection string is connecting too. | Yes      | |
 
 ### OAuth2 Configuration
 
